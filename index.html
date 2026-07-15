@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Sorting Algorithm Visualizer</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <header class="hero">
+    <div class="hero-content">
+        <div>
+            <h1>Sorting Algorithm Visualizer</h1>
+            <p>Understand sorting algorithms through interactive animations.</p>
+        </div>
+
+        <button id="theme-toggle" class="theme-toggle">
+            🌙 Dark Mode
+        </button>
+    </div>
+</header>
+
+    <main class="app">
+        <section class="controls">
+            <div class="control-group">
+                <label for="speed">Speed</label>
+                <input
+                    id="speed"
+                    type="range"
+                    min="1"
+                    max="100"
+                    value="50"
+                >
+                <span id="speed-value">50</span>
+            </div>
+
+            <div class="control-group">
+                <label for="elements">Elements</label>
+                <input
+                    id="elements"
+                    type="range"
+                    min="5"
+                    max="50"
+                    value="20"
+                >
+                <span id="elements-value">20</span>
+            </div>
+
+            <div class="control-group">
+                <label for="algorithm">Algorithm</label>
+                <select id="algorithm">
+                    <option value="bubble">Bubble Sort</option>
+                    <option value="selection">Selection Sort</option>
+                    <option value="insertion">Insertion Sort</option>
+                    <option value="heap">Heap Sort</option>
+                    <option value="shell">Shell Sort</option>
+                    <option value="merge">Merge Sort</option>
+                    <option value="quick">Quick Sort</option>
+   </select>
+            </div>
+
+            <div class="control-group">
+                <label for="order">Order</label>
+                <select id="order">
+                    <option value="asc">Ascending</option>
+                    <option value="desc">Descending</option>
+                </select>
+            </div>
+
+            <div class="button-group">
+                <button id="start-btn" class="primary-btn">Start</button>
+                <button id="stop-btn" class="danger-btn" disabled>Stop</button>
+                <button id="reset-btn">Reset</button>
+                <button id="restart-btn">Restart</button>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Comparisons</span>
+                <strong id="comparison-count">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Swaps</span>
+                <strong id="swap-count">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Status</span>
+                <strong id="status-text">Ready</strong>
+            </div>
+        </section>
+
+        <section class="content">
+            <aside class="algorithm-info">
+                <h2 id="algorithm-title">Bubble Sort</h2>
+
+                <p id="algorithm-description">
+                    Bubble Sort repeatedly compares adjacent elements and swaps
+                    them when they are in the wrong order.
+                </p>
+
+                <div class="complexity-grid">
+                    <div>
+                        <span>Best</span>
+                        <strong id="best-complexity">O(n)</strong>
+                    </div>
+
+                    <div>
+                        <span>Average</span>
+                        <strong id="average-complexity">O(n²)</strong>
+                    </div>
+
+                    <div>
+                        <span>Worst</span>
+                        <strong id="worst-complexity">O(n²)</strong>
+                    </div>
+
+                    <div>
+                        <span>Space</span>
+                        <strong id="space-complexity">O(1)</strong>
+                    </div>
+                </div>
+            </aside>
+
+            <section class="visualizer-panel">
+                <div id="bars-container" class="bars-container"></div>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script src="script/app.js"></script>
+</body>
+</html>
