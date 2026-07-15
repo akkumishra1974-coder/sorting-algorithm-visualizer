@@ -6,7 +6,7 @@ An interactive and responsive **Sorting Algorithm Visualizer** built using **HTM
 
 ## 📌 Live Demo
 
-🔗 **Website:** 
+🔗 **Website:** https://sorting-algorithm-visualizer-puce.vercel.app/
 
 ---
 
